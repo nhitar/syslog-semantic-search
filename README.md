@@ -6,6 +6,7 @@
 
 ```bash
 docker build -t syslog-search .
+ollama pull all-minilm
 docker network create ollama-net
 sudo snap set ollama host=172.17.0.1:11434
 ```
