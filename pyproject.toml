@@ -1,0 +1,9 @@
+[project]
+name = "syslog-sematic-search"
+version = "0.0.1"
+requires-python = ">=3.14"
+dependencies = ["drain3==0.9.11", "ollama>=0.6.5", "numpy"]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
